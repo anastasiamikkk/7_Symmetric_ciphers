@@ -197,8 +197,8 @@ python -X utf8 cli.py otp-decrypt --key-file otp_key.hex --text "c1fbd56a1226c0e
 `m1 = "Привет"`, `m2 = "Секрет"` с одним ключом длины 6:
 
 ```
-c1 (hex):          b74fe7f59d9aad1e260d0d87
-c2 (hex):          b771e7809d98ad6c260d0d87
+c1 (hex):          08a1caa4e7bc8463b4d4bb06
+c2 (hex):          089fcad1e7be8411b4d4bb06
 c1 XOR c2 (hex):   003e00750002007200000000
 m1 XOR m2 (hex):   003e00750002007200000000
 ```
